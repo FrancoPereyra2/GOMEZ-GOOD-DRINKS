@@ -1,0 +1,120 @@
+.productos-stock-bajo {
+    background: #ffffff;
+    border: 1px solid #d8e0ea;
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(20, 36, 60, 0.04);
+}
+
+/* ENCABEZADO */
+
+.stock-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stock-encabezado h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #14243c;
+    margin: 0;
+}
+
+.stock-encabezado h2 i {
+    font-size: 23px;
+    color: #d97706;
+}
+
+.stock-enlace {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.stock-enlace:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* TABLA */
+
+.stock-tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.stock-tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* ENCABEZADO DE LA TABLA */
+
+.stock-tabla thead th {
+    padding: 14px 10px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.stock-tabla thead th:first-child {
+    text-align: left;
+    border-radius: 8px 0 0 8px;
+}
+
+.stock-tabla thead th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* FILAS */
+
+.stock-tabla tbody td {
+    padding: 22px 10px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 16px;
+    vertical-align: middle;
+}
+
+.stock-tabla tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.stock-tabla tbody td:first-child {
+    color: #14243c;
+    font-weight: 600;
+}
+
+/* STOCK */
+
+.stock-actual {
+    color: #dc2626;
+    font-weight: 700;
+    text-align: center;
+}
+
+.stock-minimo {
+    color: #64748b;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .stock-enlace {
+        transition: none;
+    }
+}

@@ -1,0 +1,87 @@
+/* ==============================
+   HEADER PRINCIPAL
+============================== */
+
+.header-principal {
+    width: 100%;
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 30px;
+
+    background-color: #ffffff;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+    box-sizing: border-box;
+}
+
+/* TITULO DE LA PAGINA */
+
+.header-principal h1 {
+    position: relative;
+    display: inline-block;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+    margin: 0;
+    padding-left: 20px;
+
+    background: linear-gradient(
+        110deg,
+        #14243c 10%,
+        #2563eb 100%
+    );
+
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header-principal h1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 90%;
+    border-radius: 6px;
+    background: linear-gradient(
+        180deg,
+        #60a5fa,
+        #2563eb
+    );
+    box-shadow: 0 3px 10px #2563eb30;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .header-principal {
+        padding: 16px 20px;
+        min-height: 70px;
+    }
+
+    .header-principal h1 {
+        font-size: 24px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 576px) {
+    .header-principal {
+        padding: 15px;
+        min-height: 60px;
+    }
+
+    .header-principal h1 {
+        font-size: 20px;
+    }
+}

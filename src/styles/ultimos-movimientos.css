@@ -1,0 +1,138 @@
+.ultimos-movimientos {
+    background: #ffffff;
+    border: 1px solid #d8e0ea;
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(20, 36, 60, 0.04);
+}
+
+/* ENCABEZADO */
+
+.movimientos-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.movimientos-encabezado h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #14243c;
+    margin: 0;
+}
+
+.movimientos-encabezado h2 i {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+.movimientos-enlace {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.movimientos-enlace:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* LISTA DE MOVIMIENTOS */
+
+.movimientos-lista {
+    display: flex;
+    flex-direction: column;
+}
+
+.movimiento-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.movimiento-item:last-child {
+    border-bottom: none;
+    padding-bottom: 4px;
+}
+
+/* ICONOS */
+
+.movimiento-icono {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.movimiento-verde {
+    background: #e8f7ee;
+    color: #16a34a;
+}
+
+.movimiento-azul {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.movimiento-amarillo {
+    background: #fff7ed;
+    color: #d97706;
+}
+
+/* INFORMACIÓN */
+
+.movimiento-informacion {
+    flex: 1;
+    min-width: 0;
+}
+
+.movimiento-informacion h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #14243c;
+    margin: 0 0 5px;
+}
+
+.movimiento-informacion span {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* VALORES */
+
+.movimiento-valor {
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.valor-positivo {
+    color: #16a34a;
+}
+
+.valor-negativo {
+    color: #dc2626;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .movimientos-enlace {
+        transition: none;
+    }
+}

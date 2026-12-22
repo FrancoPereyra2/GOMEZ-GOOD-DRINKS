@@ -1,0 +1,149 @@
+.error404 {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.error404-contenido {
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+    animation: error404-aparecer 0.5s ease-out;
+}
+
+/* ILUSTRACIÓN */
+
+.error404-ilustracion {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.error404-numero {
+    font-size: clamp(130px, 16vw, 240px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -10px;
+    color: #e8eef7;
+    user-select: none;
+}
+
+.error404-icono {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 108px;
+    height: 108px;
+    border-radius: 24px;
+    background: #14243c;
+    color: #ffffff;
+    font-size: 48px;
+    transform: rotate(-10deg);
+    box-shadow: 0 12px 30px #14243c30;
+}
+
+/* TEXTOS */
+
+.error404-etiqueta {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background: #edf4ff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.error404-contenido h2 {
+    color: #14243c;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.error404-contenido p {
+    max-width: 500px;
+    margin: 0 auto 30px;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* BOTÓN */
+
+.error404-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 28px;
+    border-radius: 10px;
+    background: #14243c;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.error404-boton:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #2563eb30;
+}
+
+.error404-boton:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
+
+/* MARCA */
+
+.error404-marca {
+    margin-top: 50px;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.error404-marca span {
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* ANIMACIÓN */
+
+@keyframes error404-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .error404-contenido {
+        animation: none;
+    }
+
+    .error404-boton {
+        transition: none;
+    }
+}

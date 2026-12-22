@@ -1,0 +1,100 @@
+.tarjeta-indicador {
+    background: #ffffff;
+    border: 1px solid #d8e0ea;
+    border-radius: 16px;
+    padding: 22px;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(20, 36, 60, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-indicador:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(20, 36, 60, 0.09);
+}
+
+.indicador-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Iconos */
+
+.indicador-icono {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.indicador-verde {
+    background: #e8f7ee;
+    color: #16a34a;
+}
+
+.indicador-azul {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.indicador-amarillo {
+    background: #fff7ed;
+    color: #d97706;
+}
+
+.indicador-violeta {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.indicador-rojo {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+/* Información */
+
+.indicador-informacion h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.indicador-valor {
+    display: block;
+    font-size: 34px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    color: #14243c;
+    line-height: 1.2;
+}
+
+/* Descripción */
+
+.indicador-pie {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f5;
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta-indicador {
+        transition: none;
+    }
+
+    .tarjeta-indicador:hover {
+        transform: none;
+    }
+}
